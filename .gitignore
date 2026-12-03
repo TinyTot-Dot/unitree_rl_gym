@@ -160,3 +160,8 @@ cython_debug/
 
 # logs
 logs
+
+# Local Slurm output and crash dumps
+g1-*.out
+core
+core.*

@@ -32,7 +32,7 @@ class G1RoughCfg( LeggedRobotCfg ):
         added_mass_range = [-1., 3.]
         push_robots = True
         push_interval_s = 5
-        max_push_vel_xy = 1.5
+        max_push_vel_xy = 2.0
       
 
     class control( LeggedRobotCfg.control ):

@@ -3,6 +3,9 @@ import numpy as np
 from datetime import datetime
 import sys
 
+if not hasattr(np, "float"):
+    np.float = float
+
 import isaacgym
 from legged_gym.envs import *
 from legged_gym.utils import get_args, task_registry

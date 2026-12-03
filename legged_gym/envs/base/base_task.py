@@ -8,7 +8,9 @@ import torch
 # Base class for RL tasks
 class BaseTask():
 
-    def __init__(self, cfg, sim_params, physics_engine, sim_device, headless):
+    def __init__(
+        self, cfg, sim_params, physics_engine, sim_device, headless, render_offscreen=False
+    ):
         self.gym = gymapi.acquire_gym()
 
         self.sim_params = sim_params
@@ -25,7 +27,7 @@ class BaseTask():
 
         # graphics device for rendering, -1 for no rendering
         self.graphics_device_id = self.sim_device_id
-        if self.headless == True:
+        if self.headless and not render_offscreen:
             self.graphics_device_id = -1
 
         self.num_envs = cfg.env.num_envs

@@ -9,6 +9,16 @@
   <strong>This is a repository for reinforcement learning implementation based on Unitree robots, supporting Unitree Go2, H1, H1_2, and G1.</strong> 
 </p>
 
+## G1 29-DoF SafeFall experiment
+
+This fork adds experimental 29-DoF G1 nominal and SafeFall-inspired PPO environments,
+push and obstacle-trip evaluation, per-link ground-contact data collection, and
+offline trajectory screenshot/GIF rendering. These additions are a research
+adaptation and are not claimed to be an exact reproduction of the SafeFall paper.
+
+See the [G1 SafeFall experiment guide](README_G1_SAFE_FALL.md) for setup,
+commands, output interpretation, and known validation limits.
+
 <div align="center">
 
 | <div align="center"> Isaac Gym </div> | <div align="center">  Mujoco </div> |  <div align="center"> Physical </div> |
